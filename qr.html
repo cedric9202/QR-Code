@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QR code</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #fff; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #qr { width: min(80vw, 80vh); aspect-ratio: 1; }
+  #qr img, #qr canvas { width: 100% !important; height: 100% !important; image-rendering: pixelated; }
+  @media print { #qr { width: 12cm; } }
+</style>
+</head>
+<body>
+<div id="qr"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+  // Le QR code pointe automatiquement vers texte.html, dans le même dossier que cette page.
+  const lien = new URL('texte.html', location.href).href;
+  new QRCode(document.getElementById('qr'), {
+    text: lien,
+    width: 1024,
+    height: 1024,
+    correctLevel: QRCode.CorrectLevel.M
+  });
+</script>
+</body>
+</html>
