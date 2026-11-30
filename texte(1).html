@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Énigme</title>
+<style>
+  :root { --texte: #1f2328; --fond: #fbfaf7; --accent: #2f5d8a; --carte: #ffffff; --bord: #e3dfd6; }
+  @media (prefers-color-scheme: dark) {
+    :root { --texte: #e6e6e6; --fond: #16181c; --accent: #8cb8e6; --carte: #1f2228; --bord: #2e323a; }
+  }
+  html, body { height: 100%; }
+  body {
+    margin: 0; background: var(--fond); color: var(--texte);
+    font: 20px/1.7 Georgia, "Times New Roman", serif;
+    display: flex; align-items: center; justify-content: center;
+  }
+  main {
+    max-width: 600px; margin: 24px 16px; padding: 32px 26px;
+    background: var(--carte); border: 1px solid var(--bord); border-radius: 14px;
+  }
+  h1 {
+    font-family: system-ui, sans-serif; font-size: .85rem; letter-spacing: .2em;
+    text-transform: uppercase; color: var(--accent); text-align: center; margin: 0 0 1.2em;
+  }
+  p { margin: 0 0 .9em; text-align: center; }
+  p:last-child { margin-bottom: 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Énigme</h1>
+  <p>Unissez l’alpha et l’oméga sans oublier d’ajouter une pincée de Pi.</p>
+  <p>Corrigez d’une multiplication de symétries.</p>
+  <p>Concluez en ôtant les bêta pour vous ouvrir les clés de César.</p>
+</main>
+</body>
+</html>
